@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+ai-team/.lock
+ai-team/runs/
+ai-team/logs/
+ai-team/verdicts/
+ai-team/state/
+ai-team/escalations/
+ai-team/STATUS.md
+harness/*.egg-info/
+harness/build/
+harness/dist/
+.harness-mock/
